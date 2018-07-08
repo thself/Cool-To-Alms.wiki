@@ -10,17 +10,25 @@ Psychoanalysis communicates the content of a system or person. A recognition or 
 We can lose faith in knowing what is good for ourselves, a symptom of this are troubles in life, to compensate our past and future become inaccessible or misunderstood. The desire to be responsible or the belief that someone is irresponsible represents the character communicated to friends and family through your behaviour and mannerisms; similarly to want to change your personal situation through trickery or verbal communication reduces any dependency on others.
 
 [Expressing one emotion at a time to appeal to racism break]=#EOEAATTATRB
+
 HOW MANY SECTions <<¥<<<,!,,,!!!!
+
   _
+
 | x | 
  Box with a cross through
  _
+
  v
+
  \|/
+
 Equilateral triangle cut in thirds
 
 THAT’S NOT EVEN IT
+
 When i called them slow 
+
 Psychoanalysis is by no means a school of thought or a way of thinking, instead a person’s attempts to understand their own humanity is analysed and their ability to interpret this as more important than the present environment provides psychoanalysis as the rationale for past experience being as intimately represented in present circumstances as thoughts about your surroundings.
 
 #ESETATRB
