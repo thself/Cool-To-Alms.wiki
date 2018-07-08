@@ -17,6 +17,7 @@ HOW MANY SECTions <<¥<<<,!,,,!!!!
 
 | x | 
  Box with a cross through
+
  _
 
  v
